@@ -6,7 +6,7 @@
       ⛱️ Summer Sprint
     </summary>
     <ul>
-      <li><a herf="https://github.com/Wallet-expedition/MODIMOA/wiki/%F0%9F%92%AB210513-%ED%9A%8C%EC%9D%98%EB%A1%9D">💫210513 회의록</a></li>
+      <li><a href="https://github.com/Wallet-expedition/MODIMOA/wiki/%F0%9F%92%AB210513-%ED%9A%8C%EC%9D%98%EB%A1%9D">💫210513 회의록</a></li>
       <li><a herf="https://github.com/Wallet-expedition/MODIMOA/wiki/%E2%9C%A8210520-%ED%9A%8C%EC%9D%98%EB%A1%9D">✨210520 회의록</li>
       <li><a herf="https://github.com/Wallet-expedition/MODIMOA/wiki/%F0%9F%8E%87210527-%ED%9A%8C%EC%9D%98%EB%A1%9D">🎇210527 회의록</li>
       <li><a herf="https://github.com/Wallet-expedition/MODIMOA/wiki/%F0%9F%90%AF210603-%ED%9A%8C%EC%9D%98%EB%A1%9D">🐯210603 회의록</li>
